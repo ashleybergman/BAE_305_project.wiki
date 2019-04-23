@@ -8,16 +8,23 @@ Our results were very satisfactory. When the EKG pads are placed on a subject wi
 
 # Design Description
 Assembly instructions: 
-1. 
-2.
-3.
+1. Solder 5 pin breakaway header to the heart rate monitor so that it can be connected to the breadboard.
+2. Connect GND on heart rate sensor to the negative line on the breadboard (?)
+3. Connect the 3.3V on the heart rate sensor to the positive line on the breadboard
+4. Connect the OUTPUT on the heart rate sensor to Analog pin A0 on the Arduino UNO
+5. Connect the LO- on the heart rate sensor to digital pin 11 on the Arduino UNO 
+6. Connect the LO+ on the heart rate sensor to digital pin 10 on the Arduino UNO
+7. Use a wire to connect the positive line on the breadboard to the 3.3V on the Arduino UNO
+8. Then connect the LED sensors using two 220Ohm resistors 
 
 A picture of our circuit is shown below:
 
 ![IMG_3025](https://user-images.githubusercontent.com/46691767/56542332-2b469580-653c-11e9-93f5-66ef131e5d4b.jpg)
 
-A picture of our code is shown below: 
-
+Pictures of our code are shown below: 
+![project1](https://user-images.githubusercontent.com/46691767/56543771-72cf2080-6540-11e9-9be5-0cf32cda0e34.jpg)
+![project2](https://user-images.githubusercontent.com/46691767/56543780-795d9800-6540-11e9-83a1-8b85d694a976.jpg)
+![project3](https://user-images.githubusercontent.com/46691767/56543789-7fec0f80-6540-11e9-9682-248a64c7d745.jpg)
 
 # Testing Description
 Test Equipment:
@@ -38,5 +45,9 @@ Test Procedure:
 # Design Decision Discussion
 
 # Test Results Discussion
+At first, we had a hard time printing the EKG sketch because we were strictly using the voltage from the heart instead of using FFT (Fast Fourier Transform) to convert it into a frequency. Once we converted it into a frequency it was much easier to sketch and for us to find a range that worked for the LED sensors. The frequency is a more accurate representation of BPM (beats per minute) and this also helped with the display of the BPM value because before when we were using the voltage, the number was extremely off. 
+
+Limitations: EKG pads are not very high quality and do not stick to the skin very well. 
+Cannot read a heart rate that is less than 57 BPM.
 
 # Testing Results
