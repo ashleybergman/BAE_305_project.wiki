@@ -7,8 +7,26 @@ Our project consists of a circuit that contains a SparkFun single lead heart rat
 Our results were very satisfactory. When the EKG pads are placed on a subject with a heart rate above 57 and below 100 an accurate EKG sketch and BPM value is displayed and the green LED sensor is turned on. Likewise, when a subject has a heart rate above 100 or below 57, the red LED sensor is turned on.
 
 # Design Description
+Assembly instructions: 
+1. 
+2.
+3.
+
+A picture of our circuit is shown below:
+
+![IMG_3025](https://user-images.githubusercontent.com/46691767/56542332-2b469580-653c-11e9-93f5-66ef131e5d4b.jpg)
+
+A picture of our code is shown below: 
+
 
 # Testing Description
+Test Equipment:
+* SparkFun Single Lead Heart Rate Monitor - (AD8232)
+* DC 3.3V AD8232 ECG Measurement Module Kit Portable Heart Monitor (eBay)
+* New Pulsesensor Pulse Sensor Heart Rate Sensor for Arduino (eBay)
+* SparkFun USB Mini-B Cable - 6 Foot (CAB-11301)
+* LED - Assorted 20 pack (COM-12062)
+* Break Away Headers - Straight (PRT-00116)
 
 # Design Decision Discussion
 
