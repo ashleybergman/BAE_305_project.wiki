@@ -27,6 +27,13 @@ Test Equipment:
 * SparkFun USB Mini-B Cable - 6 Foot (CAB-11301)
 * LED - Assorted 20 pack (COM-12062)
 * Break Away Headers - Straight (PRT-00116)
+* Arduino Uno R3 (A000066)
+* Elegoo EL-CP-003 3pcs MB-102 Breadboard 830 point solderless 
+
+Test Procedure:
+1. 
+2.
+3.
 
 # Design Decision Discussion
 
