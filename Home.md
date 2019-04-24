@@ -40,16 +40,19 @@ Test Equipment:
 Test Procedure:
 1. Connect Arduino board to computer and verify the code, then upload it.
 2. Attach EKG pads to chest in the correct places:
-
+![Screen Shot 2019-04-23 at 9 51 08 PM](https://user-images.githubusercontent.com/46691767/56627020-28b66f80-6612-11e9-9e10-8a193da71a3d.jpg)
 3. Run the serial plotter to display the EKG sketch and the BPM value.
 4. Red LED will turn on if heart rate is out of range, and green LED will turn on if heart rate is normal.
 
 # Design Decision Discussion
+We originally wanted to have a screen that would display the BPM value attached to the breadboard but _________ and ultimately made the decision to rule out the screen and just print the BPM value on Arduino. 
 
 # Test Results Discussion
 At first, we had a hard time printing the EKG sketch because we were strictly using the voltage from the heart instead of using FFT (Fast Fourier Transform) to convert it into a frequency. Once we converted it into a frequency it was much easier to sketch and for us to find a range that worked for the LED sensors. The frequency is a more accurate representation of BPM (beats per minute) and this also helped with the display of the BPM value because before when we were using the voltage, the number was extremely off. 
 
-Limitations: EKG pads are not very high quality and do not stick to the skin very well. 
-Cannot read a heart rate that is less than 57 BPM.
+Limitations: 
+* EKG pads are not very high quality and do not stick to the skin very well. 
+* Cannot read a heart rate that is less than 57 BPM.
 
 # Testing Results
+Kennedy has an extremely normal heart rate that is almost always around 60 BPM, so to get a heart beat within the normal range to test if the green LED would light up, we attached the EKG pads to her. To get an abnormal BPM to test if the red LED would light up, we attached the EKG pads to Ashley because she has an irregularly high heart rate, or each of us would perform some physical exercise to elevate the heart rate to get the same result. 
