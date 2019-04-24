@@ -38,9 +38,11 @@ Test Equipment:
 * Elegoo EL-CP-003 3pcs MB-102 Breadboard 830 point solderless 
 
 Test Procedure:
-1. 
-2.
-3.
+1. Connect Arduino board to computer and verify the code, then upload it.
+2. Attach EKG pads to chest in the correct places:
+
+3. Run the serial plotter to display the EKG sketch and the BPM value.
+4. Red LED will turn on if heart rate is out of range, and green LED will turn on if heart rate is normal.
 
 # Design Decision Discussion
 
