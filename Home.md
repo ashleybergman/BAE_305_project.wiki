@@ -46,6 +46,7 @@ Test Procedure:
 
 # Design Decision Discussion
 We originally wanted to have a screen that would display the BPM value attached to the breadboard but _________ and ultimately made the decision to rule out the screen and just print the BPM value on Arduino. 
+Originally, processing was used on Arduino to produce the EKG sketch and the BPM, but when we were troubleshooting with the help of Dr. Dvorak, we learned that Fast Fourier Transform was more applicable to our device. Our graph initially showed the voltage when using processing, but with FFT, the graph displayed a frequency, which made the EKG graph more accurate. Fast Fourier Transform is an algorithm that calculates the Fourier Transform of some sequence or it transforms the structure of a cycle of waveforms into sine components. This can be used for many different types of signal processing and can show "...various types of frequency activity in useful ways." (Techopedia) This is why FFT was a great addition to our code in order to produce an EKG sketch since it consisted of producing frequencies from the heart over time. 
 
 # Test Results Discussion
 At first, we had a hard time printing the EKG sketch because we were strictly using the voltage from the heart instead of using FFT (Fast Fourier Transform) to convert it into a frequency. Once we converted it into a frequency it was much easier to sketch and for us to find a range that worked for the LED sensors. The frequency is a more accurate representation of BPM (beats per minute) and this also helped with the display of the BPM value because before when we were using the voltage, the number was extremely off.  We used the AD8232 Heart Rate Monitor hookup guide as a guide to see what the EKG sketch should look like and to get a better understanding of what the different parts of this sketch are. After examining this page, we compared the sketch from the website to the sketch that Arduino produced and saw that the sketches were similar to one another, indicating that our circuit was functioning correctly. 
@@ -56,3 +57,6 @@ Limitations:
 
 # Testing Results
 Kennedy has an extremely normal heart rate that is almost always around 60 BPM, so to get a heart beat within the normal range to test if the green LED would light up, we attached the EKG pads to her. To get an abnormal BPM to test if the red LED would light up, we attached the EKG pads to Ashley because she has an irregularly high heart rate, or each of us would perform some physical exercise to elevate the heart rate to get the same result. The results stated indicate that the device functions as it is supposed to and that our code is correct since the device is able to complete all tasks that were listed on the project backlog. 
+
+# Citations 
+“What Is Fast Fourier Transform (FFT)? - Definition from Techopedia.” Techopedia.com,    www.techopedia.com/definition/7167/fast-fourier-transform-fft.
