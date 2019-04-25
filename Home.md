@@ -4,7 +4,7 @@ Courtney Conklin, Kennedy Krieg, Payton Suellentrop, and Ashley Bergman
 # Summary
 Our project consists of a circuit that contains a SparkFun single lead heart rate monitor, EKG pads, two LED sensors, and an Arduino Uno. Our main goal was to use the EKG pads to measure heart rate and produce an EKG sketch. The sketch displays the frequency that has been converted from the voltage from our heart using the FFT (Fast Fourier Transform) function on Arduino. The serial plotter also displays the BPM (beats per minute) over time. We also wanted to set a normal range for the heart rate so that when it was inside the range, the green LED lights up, but when the heart rate is outside the normal range the red LED lights up. 
 
-Our results were very satisfactory. When the EKG pads are placed on a subject with a heart rate above 57 and below 100 an accurate EKG sketch and BPM value is displayed and the green LED sensor is turned on. Likewise, when a subject has a heart rate above 100 or below 57, the red LED sensor is turned on.
+Our results were very satisfactory. When the EKG pads are placed on a subject with a heart rate above 57 and below 100, an accurate EKG sketch and BPM value is displayed and the green LED sensor is turned on. Likewise, when a subject has a heart rate above 100 or below 57, the red LED sensor is turned on.
 
 # Design Description
 Assembly instructions: 
@@ -48,11 +48,11 @@ Test Procedure:
 We originally wanted to have a screen that would display the BPM value attached to the breadboard but _________ and ultimately made the decision to rule out the screen and just print the BPM value on Arduino. 
 
 # Test Results Discussion
-At first, we had a hard time printing the EKG sketch because we were strictly using the voltage from the heart instead of using FFT (Fast Fourier Transform) to convert it into a frequency. Once we converted it into a frequency it was much easier to sketch and for us to find a range that worked for the LED sensors. The frequency is a more accurate representation of BPM (beats per minute) and this also helped with the display of the BPM value because before when we were using the voltage, the number was extremely off. 
+At first, we had a hard time printing the EKG sketch because we were strictly using the voltage from the heart instead of using FFT (Fast Fourier Transform) to convert it into a frequency. Once we converted it into a frequency it was much easier to sketch and for us to find a range that worked for the LED sensors. The frequency is a more accurate representation of BPM (beats per minute) and this also helped with the display of the BPM value because before when we were using the voltage, the number was extremely off.  We used the AD8232 Heart Rate Monitor hookup guide as a guide to see what the EKG sketch should look like and to get a better understanding of what the different parts of this sketch are. After examining this page, we compared the sketch from the website to the sketch that Arduino produced and saw that the sketches were similar to one another, indicating that our circuit was functioning correctly. 
 
 Limitations: 
 * EKG pads are not very high quality and do not stick to the skin very well. 
 * Cannot read a heart rate that is less than 57 BPM.
 
 # Testing Results
-Kennedy has an extremely normal heart rate that is almost always around 60 BPM, so to get a heart beat within the normal range to test if the green LED would light up, we attached the EKG pads to her. To get an abnormal BPM to test if the red LED would light up, we attached the EKG pads to Ashley because she has an irregularly high heart rate, or each of us would perform some physical exercise to elevate the heart rate to get the same result. 
+Kennedy has an extremely normal heart rate that is almost always around 60 BPM, so to get a heart beat within the normal range to test if the green LED would light up, we attached the EKG pads to her. To get an abnormal BPM to test if the red LED would light up, we attached the EKG pads to Ashley because she has an irregularly high heart rate, or each of us would perform some physical exercise to elevate the heart rate to get the same result. The results stated indicate that the device functions as it is supposed to and that our code is correct since the device is able to complete all tasks that were listed on the project backlog. 
