@@ -15,7 +15,7 @@ Assembly instructions:
 5. Connect the LO- on the heart rate sensor to digital pin 11 on the Arduino UNO 
 6. Connect the LO+ on the heart rate sensor to digital pin 10 on the Arduino UNO
 7. Use a wire to connect the positive line on the breadboard to the 3.3V on the Arduino UNO
-8. Then connect the LED sensors using two 220Ohm resistors 
+8. Then connect the LED sensors using two 220 Ohm resistors 
 
 A picture of our circuit is shown below:
 
