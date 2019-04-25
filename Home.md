@@ -25,7 +25,7 @@ Pictures of our code are shown below:
 ![project1](https://user-images.githubusercontent.com/46691767/56543771-72cf2080-6540-11e9-9be5-0cf32cda0e34.jpg)
 ![project2](https://user-images.githubusercontent.com/46691767/56543780-795d9800-6540-11e9-83a1-8b85d694a976.jpg)
 ![project3](https://user-images.githubusercontent.com/46691767/56543789-7fec0f80-6540-11e9-9682-248a64c7d745.jpg)
-
+This part of the code is turning the frequency in a BPM in comparing it to the range we set up. A green LED will turn on if the BMP is <57 or >=100 and if it is outside that range a red LED will turn on. 
 # Testing Description
 Test Equipment:
 * SparkFun Single Lead Heart Rate Monitor - (AD8232)
