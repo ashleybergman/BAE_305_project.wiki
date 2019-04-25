@@ -9,7 +9,7 @@ Our results were very satisfactory. When the EKG pads are placed on a subject wi
 # Design Description
 Assembly instructions: 
 1. Solder 5 pin breakaway header to the heart rate monitor so that it can be connected to the breadboard.
-2. Connect GND on heart rate sensor to the negative line on the breadboard (?)
+2. Connect GND on heart rate sensor to the negative line on the breadboard 
 3. Connect the 3.3V on the heart rate sensor to the positive line on the breadboard
 4. Connect the OUTPUT on the heart rate sensor to Analog pin A0 on the Arduino UNO
 5. Connect the LO- on the heart rate sensor to digital pin 11 on the Arduino UNO 
