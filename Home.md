@@ -67,5 +67,6 @@ Kennedy has a low resting heart rate that is almost always around 60 BPM, so to 
 
 # Citations 
 “What Is Fast Fourier Transform (FFT)? - Definition from Techopedia.” Techopedia.com,    www.techopedia.com/definition/7167/fast-fourier-transform-fft.
+
 "AD8232 Heart Rate Monitor Hookup Guide." learn.sparkfun.com, 
 https://learn.sparkfun.com/tutorials/ad8232-heart-rate-monitor-hookup-guide/all 
