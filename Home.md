@@ -4,12 +4,12 @@ Courtney Conklin, Kennedy Krieg, Payton Suellentrop, and Ashley Bergman
 # Summary
 Our project consists of a circuit that contains a SparkFun single lead heart rate monitor, EKG pads, two LED sensors, and an Arduino Uno. Our main goal was to use the EKG pads to measure heart rate and produce an EKG sketch. The sketch displays the frequency that has been converted from the voltage from our heart using the FFT (Fast Fourier Transform) function on Arduino. The serial plotter also displays the BPM (beats per minute) over time. We also set a range for a healthy resting heart rate. When your BPM is inside the range, the green LED lights up, but when your BPM is outside the range the red LED lights up. 
 
-Our results were very satisfactory. When the EKG pads are placed on a subject with a heart rate above 57 and below 100, an accurate EKG sketch and BPM value is displayed and the green LED sensor is turned on. Likewise, when a subject has a heart rate above 100 or below 57, the red LED sensor is turned on.
+Our results were very satisfactory. When the EKG pads are placed on a subject with a heart rate above 57 and below 100, an accurate EKG sketch and BPM value are displayed and the green LED sensor is turned on. Likewise, when a subject has a heart rate above 100 or below 57, the red LED sensor is turned on.
 
 # Design Description
 Assembly instructions: 
 1. Solder 5 pin breakaway header to the heart rate monitor so that it can be connected to the breadboard.
-2. Connect GND on heart rate sensor to the negative line on the breadboard 
+2. Connect GND on the heart rate sensor to the negative line on the breadboard 
 3. Connect the 3.3V on the heart rate sensor to the positive line on the breadboard
 4. Connect the OUTPUT on the heart rate sensor to Analog pin A0 on the Arduino UNO
 5. Connect the LO- on the heart rate sensor to digital pin 11 on the Arduino UNO 
@@ -24,15 +24,15 @@ A picture of our circuit is shown below:
 Pictures of our code are shown below: 
 ![project1](https://user-images.githubusercontent.com/46691767/56543771-72cf2080-6540-11e9-9be5-0cf32cda0e34.jpg)
 
-This part of the code is initializing that the sensor readings will come from A0. Then is it initializing the sampling period. 
+This part of the code is initializing that the sensor readings will come from A0. Then it is initializing the sampling period. 
 
 ![project2](https://user-images.githubusercontent.com/46691767/56543780-795d9800-6540-11e9-83a1-8b85d694a976.jpg)
 
-This part of the code is taking a sample of heart beats. 
+This part of the code is taking a sample of heartbeats. 
 
 ![project3](https://user-images.githubusercontent.com/46691767/56543789-7fec0f80-6540-11e9-9682-248a64c7d745.jpg)
 
-This part of the code is turning the frequency into BPM and comparing it to the range we set up. A green LED will turn on if the BMP is =<57 or >=100 and if it is outside that range a red LED will turn on. 
+This part of the code is turning the frequency into BPM and comparing it to the range we set up. A green LED will turn on if the BMP is >=57 or <=100 and if it is outside that range a red LED will turn on. 
 # Testing Description
 Test Equipment:
 * SparkFun Single Lead Heart Rate Monitor - (AD8232)
@@ -45,11 +45,11 @@ Test Equipment:
 * Elegoo EL-CP-003 3pcs MB-102 Breadboard 830 point solderless 
 
 Test Procedure:
-1. Connect Arduino board to computer and verify the code, then upload it.
-2. Attach EKG pads to chest in the correct places:
+1. Connect Arduino board to the computer and verify the code, then upload it.
+2. Attach EKG pads to the chest in the correct places:
 ![Screen Shot 2019-04-23 at 9 51 08 PM](https://user-images.githubusercontent.com/46691767/56627020-28b66f80-6612-11e9-9e10-8a193da71a3d.jpg)
 3. Run the serial plotter to display the EKG sketch and the BPM value.
-4. Red LED will turn on if heart rate is out of range, and green LED will turn on if heart rate is normal.
+4. Red LED will turn on if the heart rate is out of range, and the green LED will turn on if the heart rate is normal.
 
 # Design Decision Discussion
 We originally wanted to have a screen that would display the BPM value attached to the breadboard but coding liquid crystal turned out to be extremely difficult so we made the decision to rule out the screen and just print the BPM value on Arduino. We could do this because we didn't say that we would have a screen displaying the BMP in our product backlog. 
@@ -60,10 +60,10 @@ At first, we had a hard time printing the EKG sketch because we were strictly us
 
 Limitations: 
 * EKG pads are not very high quality and do not stick to the skin very well. 
-* Cannot read a heart rate that is less than 57 BPM.
+* The range in which the green light will come on is limited based on the average resting heart rate range, anything outside of this range will turn red. 
 
 # Testing Results
-Kennedy has an extremely normal heart rate that is almost always around 60 BPM, so to get a heart beat within the normal range to test if the green LED would light up, we attached the EKG pads to her. To get an abnormal BPM to test if the red LED would light up, we attached the EKG pads to Ashley because she has an irregularly high heart rate, or each of us would perform some physical exercise to elevate the heart rate to get the same result. The results stated indicate that the device functions as it is supposed to and that our code is correct since the device is able to complete all tasks that were listed on the project backlog. 
+Kennedy has a low resting heart rate that is almost always around 60 BPM, so to get a heartbeat within the normal range to test if the green LED would light up, we attached the EKG pads to her. To get an abnormal BPM to test if the red LED would light up, we attached the EKG pads to Ashley because she has an irregularly high heart rate, or each of us would perform some physical exercise to elevate the heart rate to get the same result. The results stated indicate that the device functions as it is supposed to and that our code is correct since the device is able to complete all tasks that were listed on the project backlog. 
 
 # Citations 
 “What Is Fast Fourier Transform (FFT)? - Definition from Techopedia.” Techopedia.com,    www.techopedia.com/definition/7167/fast-fourier-transform-fft.
